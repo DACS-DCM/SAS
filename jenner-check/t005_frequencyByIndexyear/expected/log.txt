@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA tmp
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote tmp (8 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset tmp has 4 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=tmp
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables

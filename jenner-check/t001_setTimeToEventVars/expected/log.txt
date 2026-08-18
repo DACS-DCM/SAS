@@ -1,0 +1,58 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA population
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote population (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp
+
+
+NOTE: Read 10 rows from population.
+NOTE: Wrote tmp (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp
+
+
+NOTE: Read 10 rows from tmp.
+NOTE: Wrote tmp (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp
+
+
+NOTE: Read 10 rows from tmp.
+NOTE: Wrote tmp (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp
+
+
+NOTE: Read 10 rows from tmp.
+NOTE: Wrote tmp (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmp
+
+
+NOTE: Read 10 rows from tmp.
+NOTE: Wrote tmp (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA populationWithTimeToEventVars
+
+
+NOTE: Read 10 rows from tmp.
+NOTE: Wrote populationWithTimeToEventVars (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

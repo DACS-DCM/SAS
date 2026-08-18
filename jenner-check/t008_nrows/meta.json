@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_nrows",
+  "source_file": "nrows",
+  "source_blob_sha": "7519d5945f45c3396541eae5027279d4c66ef9de",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller for the PROC SQL row-count macro (select count(*) into :nrows, then %put &=nrows). Macro copied unmodified into script.sas as a %macro call; autoexec supplies a synthetic 5-row sample (fabricated pnr, no real patient data). The macro's only observable behavior is the log NOTE + %put, both pinned in expected.json."
+}

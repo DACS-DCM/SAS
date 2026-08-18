@@ -1,0 +1,17 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+indexyear    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+.                    1     12.50            1        12.50
+2018                 3     37.50            4        50.00
+2019                 2     25.00            6        75.00
+2020                 2     25.00            8       100.00
+
+indexyear  COUNT   PERCENT
+---------  -----  --------
+        .      1   12.5000
+     2018      3   37.5000
+     2019      2   25.0000
+     2020      2   25.0000
+

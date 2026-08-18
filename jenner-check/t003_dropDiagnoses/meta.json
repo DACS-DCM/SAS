@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_dropDiagnoses",
+  "source_file": "dropDiagnosesBefore, dropDiagnosesAfter",
+  "source_blob_sha": "dropDiagnosesBefore=e8d6e1dc58c3d96ff87ae75207f71e3e8a2b7cb8; dropDiagnosesAfter=ca3a0ddffa6520d8a439e54737cbfbc2baaf7b43",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller chaining the two diagnosis-date WHERE-clause filter macros. Macros copied unmodified into script.sas as %macro calls; autoexec supplies a synthetic 8-row diagnosisDate sample (fabricated pnr, no real patient data) spanning both sides of the study window. PROC PRINT makes the surviving rows observable."
+}

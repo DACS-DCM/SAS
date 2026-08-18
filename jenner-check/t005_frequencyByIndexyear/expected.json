@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T19:38:00Z",
+  "_captured_run_id": "r_14099745f88d4b61beae0f2ade7f0629",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset tmp has 4 observations and 3 variables.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

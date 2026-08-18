@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_findEntryDate_findExitDate",
+  "source_file": "findEntryDate, findExitDate",
+  "source_blob_sha": "findEntryDate=e808be0b6790aef3abf6593b9589a5d4dedff278; findExitDate=4ecd375a2c3ffacf23aa3f375dc0bc0ab2337e6a",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller for the two eligibility-window macros (max()-of-3 entry date, min()-of-4 exit date). Macros copied unmodified into script.sas as %macro calls; autoexec supplies their definitions plus a synthetic 5-row date sample (fabricated pnr, no real patient data). PROC PRINT added to make the derived dates observable."
+}

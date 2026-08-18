@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_setTimeToEventVars",
+  "source_file": "setTimeToEventVars.sas",
+  "source_blob_sha": "f1ab259b8400d43121b2a6a01b3941710a6e3746",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Upstream's only caller script, byte-identical. Chains %load/%setEventOfInterestDateTo/%setCompetingEventDateTo/%setEventDate/%setEvent/%saveAs against a synthetic 10-row population dataset (fabricated pnr + exitdate; no real patient data). autoexec supplies the six macro definitions plus the population sample and the two %let date constants the script references."
+}
