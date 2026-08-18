@@ -1,0 +1,11 @@
+{
+  "_captured_at": "2026-08-18T19:33:00Z",
+  "_captured_run_id": "r_39790393b67147eeb38415cc11342147",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tmp (4 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

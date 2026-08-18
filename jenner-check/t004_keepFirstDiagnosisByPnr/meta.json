@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_keepFirstDiagnosisByPnr",
+  "source_file": "keepFirstDiagnosisByPnr",
+  "source_blob_sha": "b4849c0e1b2d87c05650e248d14eb17e90edd733",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller for the sort-by-pnr/diagnosisDate + first.pnr dedup macro. Macro copied unmodified into script.sas as a %macro call; autoexec supplies a synthetic 9-row sample with 2-3 diagnoses per pnr (fabricated pnr/date/ICD-like code, no real patient data) so the sort+first.pnr collapse has real duplicates. PROC PRINT makes the kept rows observable."
+}

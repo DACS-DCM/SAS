@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T19:20:00Z",
+  "_captured_run_id": "r_29c065aba1164894a90ec3983ac74cc0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote population (10 rows, 2 columns).",
+    "NOTE: Wrote tmp (10 rows, 6 columns).",
+    "NOTE: Wrote populationWithTimeToEventVars (10 rows, 6 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

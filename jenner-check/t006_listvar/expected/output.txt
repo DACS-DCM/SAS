@@ -1,0 +1,7 @@
+
+VARNUM       NAME       LABEL
+------  ---------  ----------
+     1  pnr        Person ID
+     2  sex        Sex
+     3  indexyear  Index year
+

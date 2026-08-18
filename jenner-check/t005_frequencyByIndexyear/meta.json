@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_frequencyByIndexyear",
+  "source_file": "frequencyByIndexyear.sas",
+  "source_blob_sha": "e4e0269d23d34b2b401b73db120115b05dd1c5a4",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller for the PROC FREQ /missing macro. Macro copied unmodified into script.sas as a %macro call; autoexec supplies a synthetic 8-row indexyear sample (fabricated pnr, one deliberately missing indexyear, no real patient data) so the /missing option has a category to show. PROC PRINT after the call shows the frequency table the macro writes back into tmp."
+}

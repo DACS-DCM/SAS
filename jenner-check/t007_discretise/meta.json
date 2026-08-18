@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_discretise",
+  "source_file": "discretise.sas",
+  "source_blob_sha": "9d541218f6d122a0c73062f17a54b9ecb34ef5c8",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller for the small-cell discretisation statement-macro (recodes counts < 5 to the string '<5', otherwise keeps the numeric value as text via put(...,7.), then drops/renames back to the original variable name). Macro invoked unmodified inline inside a data step in script.sas, exactly as written to be used; autoexec supplies a synthetic 6-row count sample (fabricated pnr, no real patient data) spanning both branches of the if-condition. PROC PRINT shows the recoded values."
+}

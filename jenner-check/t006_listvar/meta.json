@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_listvar",
+  "source_file": "listvar.sas",
+  "source_blob_sha": "4144f9c4ac59ed876187dc5e28f039e85da425be",
+  "source_commit": "db03b96882dadf82a4bb8025188cd4a5469b273e",
+  "notes": "Caller for the PROC CONTENTS/PROC SORT variable-listing macro. Macro copied unmodified into script.sas as a %macro call; autoexec supplies a tiny synthetic labeled dataset (fabricated pnr/indexyear/sex, no real patient data) so the variable metadata (name/varnum/label) has real content. PROC PRINT on the macro's own out= dataset shows the listing."
+}
